@@ -7,9 +7,9 @@ CORS(app)
 
 # Database Configuration
 db_config = {
-    'host': 'book-rds.cinsoscgioqa.us-east-1.rds.amazonaws.com',
+    'host': 'database-1.cr0wcamaq1ph.ap-south-1.rds.amazonaws.com',
     'user': 'admin',
-    'password': 'SuperSecretPass123',
+    'password': 'Rama#1234',
     'database': 'dev'
 }
 
